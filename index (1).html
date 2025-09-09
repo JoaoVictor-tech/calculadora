@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora Simples</h1>
+
+        <label>Número 1:</label>
+        <input type="text" id="num1"> <br>
+        
+        <label>Número 2:</label>
+        <input type="text" id="num2"> <br>
+
+        <label>Resultado: </label>
+        <label id="resultado">______________ </label> <br>
+
+        <div class="button-group">
+        <button onclick="somar()"> + </button>
+        <button onclick="subtrair()"> - </button>
+        <button onclick="multiplicar()" class="sinal_multiplication"> * </button>
+        <button onclick="dividir()"> / </button>
+        <button onclick="exponencial()"> x<sup>y</sup> </button>
+        </div>
+    </div>
+
+
+    
+</body>
+</html>
